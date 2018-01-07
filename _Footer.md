@@ -1,0 +1,1 @@
+For questions, licensing and support of the iConfRTC SDK, email us at support@avspeed.com
